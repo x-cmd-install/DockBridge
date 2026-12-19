@@ -2,6 +2,8 @@
 
 [English version](./README.md)
 
+> ⚠️ 此项目已归档（archived）。
+
 DockBridge is a Go-based client-server system that provisions Hetzner Cloud servers for Docker containers, with laptop lock detection and keep-alive features. It enables seamless Docker workflows by proxying commands to remote Hetzner Cloud instances, managing server lifecycle by user activity and connection status.
 
 [![x-cmd/install — DockBridge Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/DockBridge.svg?lang=zh)](https://x-cmd.com/install/DockBridge)
@@ -47,12 +49,12 @@ x install DockBridge
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 1 | 3 | 1 | 0 | 0 | 50 |
-| last720d | 2024-12-28 | 1 | 4 | 1 | 0 | 0 | 85 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 1 | 3 | 1 | 0 | 0 | 50 |
+| last720d | 2024-12-29 | 1 | 4 | 1 | 0 | 0 | 85 |
 
 ## Release 资产
 
@@ -75,4 +77,4 @@ DockBridge 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:14:53Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T05:01:41Z._
